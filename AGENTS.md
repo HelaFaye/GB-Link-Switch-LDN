@@ -74,5 +74,6 @@ This project bridges Pokémon FireRed/LeafGreen and related GBA clients to Ninte
 - Keep all protocol versions and firmware/client compatibility explicit. When a fix belongs in GBLink firmware, Celio-Server, or an upstream emulator/library, make a focused backport or upstream contribution and record the source commit.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `GB-Link/GB-Link-Switch-LDN`.
 
 Review GBA emulator, GB-Link firmware, Celio service, Switch transport and ESP32 firmware source projects independently. Keep shared framing and session contracts synchronized; use qemu_esp32 for modeled S3/C5 firmware only.
